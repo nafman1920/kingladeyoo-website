@@ -202,3 +202,10 @@ main a,section a{color:#fdba74!important}
 .listen-card,.themes,.project,.fact-sheet,.press-box,.bio-panel{background:#1e1034!important;color:#fff!important}
 .listen-card *,.themes *,.project *,.fact-sheet *,.press-box *{color:#f5efff!important}
 .theme-tags span{background:#2a1850!important;color:#fff!important}
+
+/* Second press photo in About aside — 2026-12-27 */
+.press-figure{margin:0 0 22px}
+.press-figure img{width:100%;display:block}
+.press-figure figcaption{margin-top:12px;font-family:"Archivo",sans-serif;font-size:.9rem;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.press-figure figcaption a{text-decoration:none}
+.press-figure figcaption a:hover{text-decoration:underline}
