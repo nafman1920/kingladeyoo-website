@@ -136,6 +136,7 @@
   .social-list a:hover{color:var(--accent)}
   .social-list .handle{color:var(--muted);font-weight:600;overflow-wrap:anywhere;text-align:right}
   .single .meaning{font-family:"Source Serif 4",serif;font-style:italic;font-size:1.2rem;color:#f0c98a;margin:14px 0 0}
+  .single .story{font-family:"Source Serif 4",serif;font-style:italic;font-size:1.08rem;line-height:1.55;color:#e8dcc2;border-left:3px solid #f0c98a;margin:18px 0 0;padding-left:16px;max-width:520px}
 
   footer{margin-top:84px;background:var(--teal-deep);color:#d9c9a8;padding:52px 0 60px}
   footer .foot{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-end}
